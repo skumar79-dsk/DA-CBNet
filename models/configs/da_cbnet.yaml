@@ -1,0 +1,9 @@
+# DA-CBNet training configuration (Table VII of the paper)
+lr: 0.001                # Adam, initial learning rate, cosine annealing
+batch_size: 256          # windows per batch
+max_epochs: 25
+early_stop_patience: 5   # early stopping on validation macro-F1
+focal_gamma: 2.0         # focal modulation
+cb_beta: 0.999           # class-balance effective-number beta
+window: 32               # frames per window
+seeds: [42, 123, 2024, 3407, 7777]   # 42 = reference run

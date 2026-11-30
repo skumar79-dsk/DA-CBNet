@@ -1,0 +1,4 @@
+# CatBoost baseline (paper macro-F1 0.9996, 216.0 s train). Defaults; align with original runs.
+iterations: 500
+depth: 8
+learning_rate: 0.1

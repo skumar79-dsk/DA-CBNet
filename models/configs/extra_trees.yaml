@@ -1,0 +1,2 @@
+# Extra Trees baseline (paper macro-F1 0.9992, 17.7 s train). Defaults; align with original runs.
+n_estimators: 300

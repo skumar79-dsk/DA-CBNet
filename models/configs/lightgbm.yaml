@@ -1,0 +1,4 @@
+# LightGBM baseline (paper macro-F1 0.9996, 35.0 s train). Defaults; align with original runs.
+n_estimators: 300
+num_leaves: 63
+learning_rate: 0.1

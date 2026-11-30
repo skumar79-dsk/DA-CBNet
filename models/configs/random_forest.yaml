@@ -1,0 +1,2 @@
+# Random Forest baseline (paper macro-F1 0.9995, 79.6 s train). Defaults; align with original runs.
+n_estimators: 300

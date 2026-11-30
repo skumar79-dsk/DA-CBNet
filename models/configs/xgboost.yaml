@@ -1,0 +1,5 @@
+# XGBoost baseline (paper macro-F1 0.9997, 27.8 s train). Defaults; align with original runs.
+n_estimators: 300
+max_depth: 8
+learning_rate: 0.1
+tree_method: hist

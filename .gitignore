@@ -1,0 +1,6 @@
+data/
+runs/
+runs_smoke/
+__pycache__/
+*.pyc
+*.pt
